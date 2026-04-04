@@ -1,0 +1,108 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>About - AI Complaint Prioritizer</title>
+	<link rel="stylesheet" href="{% static 'css/style.css' %}" type="text/css">
+</head>
+<body>
+	<div class="header">
+		<div>
+			<a href="{% url 'index' %}" id="logo"><img src="{% static 'images/logo1.png' %}" alt="images/logo1.png"></a>
+			<ul>
+				<li>
+					<a href="{% url 'index' %}">Home</a>
+				</li>
+				<li class="selected">
+					<a href="{% url 'about' %}">About System</a>
+				</li>
+				<li>
+					<a href="{% url 'collections' %}">Categories</a>
+					<ul>
+						<li>
+							<a href="{% url 'collections' %}">Public Issues</a>
+						</li>
+						<li>
+							<a href="{% url 'collections' %}">Service Complaints</a>
+						</li>
+					</ul>
+				</li>
+				<li>
+					<a href="{% url 'blog' %}">Complaints</a>
+				</li>
+				<li>
+					<a href="{% url 'locator' %}">Contact</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+
+	<div class="body">
+		<div class="about">
+			<img src="{% static 'images/mainbg.jpg' %}" alt="">
+			<h2>About AI-Based Smart Complaint Prioritization System</h2>
+			<ul>
+				<li>
+					<a href="#"><img src="{% static 'images/mainbg.jpg' %}" alt=""></a>
+					<h3>What is this System?</h3>
+					<p>
+						This system is designed to automatically analyze user complaints and assign priority levels using intelligent techniques. It helps organizations respond quickly to urgent issues and manage complaints efficiently.
+					</p>
+				</li>
+
+				<li>
+					<a href="#"><img src="{% static 'images/mainbg.jpg' %}" alt=""></a>
+					<h3>How It Works</h3>
+					<p>
+						Users submit complaints through the system. The AI analyzes keywords and context in the complaint and classifies it into High, Medium, or Low priority, helping authorities take faster action where needed.
+					</p>
+				</li>
+
+				<li>
+					<a href="#"><img src="{% static 'images/mainbg.jpg' %}" alt=""></a>
+					<h3>Why Use This System?</h3>
+					<p>
+						This system reduces manual effort, improves response time, and ensures that critical complaints are handled first. It enhances efficiency in public service and customer support management.
+					</p>
+				</li>
+
+				<li>
+					<a href="#"><img src="{% static 'images/maibg.jpg' %}" alt=""></a>
+					<h3>System Features</h3>
+					<p>
+						- AI-based complaint analysis <br>
+						- Automatic priority classification <br>
+						- Complaint tracking and history <br>
+						- User-friendly interface
+					</p>
+					<p>
+						This project demonstrates how artificial intelligence can be applied to real-world problem-solving in complaint management systems.
+					</p>
+				</li>
+			</ul>
+		</div>
+	</div>
+
+	<div class="footer">
+		<div>
+			<p>
+				&#169; AI Complaint Prioritizer
+			</p>
+			<ul>
+				<li>
+					<a href="#">Privacy Policy</a>
+				</li>
+				<li>
+					<a href="#">Terms And Conditions</a>
+				</li>
+			</ul>
+			<div class="connect">
+				<a href="#" id="twitter">Twitter</a>
+				<a href="#" id="facebook">Facebook</a>
+				<a href="#" id="googleplus">Google+</a>
+			</div>
+		</div>
+	</div>
+</body>
+</html>

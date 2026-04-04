@@ -1,0 +1,132 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Help Centre - AI Complaint Prioritizer</title>
+	<link rel="stylesheet" href="{% static 'css/style.css' %}" type="text/css">
+</head>
+<body>
+	<div class="header">
+		<div>
+			<a href="{% url 'index' %}" id="logo">
+				<img src="{% static 'images/logo1.png' %}" alt="images/logo1.png">
+			</a>
+			<ul>
+				<li>
+					<a href="{% url 'index' %}">Home</a>
+				</li>
+				<li>
+					<a href="{% url 'about' %}">About System</a>
+				</li>
+				<li>
+					<a href="{% url 'collections' %}">Categories</a>
+					<ul>
+						<li><a href="{% url 'collections' %}">Public Issues</a></li>
+						<li><a href="{% url 'collections' %}">Service Complaints</a></li>
+					</ul>
+				</li>
+				<li>
+					<a href="{% url 'blog' %}">Complaint History</a>
+				</li>
+				<li class="selected">
+					<a href="{% url 'locator' %}">Help Centre</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+
+	<div class="body">
+		<div class="locator">
+
+			<!-- Help Form -->
+			<div class="search">
+				<h3>Need Help?</h3>
+				<form method="POST">
+					{% csrf_token %}
+
+					<label>Your Name</label>
+					<input type="text" name="name">
+
+					<label>Email</label>
+					<input type="email" name="email">
+
+					<label>Your Issue</label>
+					<input type="text" name="issue">
+
+					<input type="submit" value="Submit Request" id="submit">
+				</form>
+			</div>
+
+			<ul>
+				<li>
+					<div>
+						<h4>Customer Support</h4>
+						<p>Email: support@aicomplaint.com</p>
+						<p>Phone: +91 9876543210</p>
+						<p>Hours: 9:00 AM – 6:00 PM</p>
+						<a href="#">Contact Now</a>
+					</div>
+
+					<div>
+						<h4>Technical Support</h4>
+						<p>Email: tech@aicomplaint.com</p>
+						<p>Phone: +91 9123456780</p>
+						<p>Hours: 10:00 AM – 8:00 PM</p>
+						<a href="#">Get Help</a>
+					</div>
+				</li>
+
+				<li>
+					<div>
+						<h4>Emergency Complaints</h4>
+						<p>For urgent issues like fire, safety, or accidents</p>
+						<p>Helpline: 100 / 101</p>
+						<a href="#">Report Emergency</a>
+					</div>
+
+					<div>
+						<h4>FAQs</h4>
+						<p>• How are complaints prioritized?</p>
+						<p>• How to track complaint status?</p>
+						<p>• How long does resolution take?</p>
+						<a href="#">View FAQs</a>
+					</div>
+				</li>
+
+				<li>
+					<div>
+						<h4>Office Address</h4>
+						<p>AI Complaint Center</p>
+						<p>Kerala, India</p>
+						<p>PIN: 688001</p>
+						<a href="#">View Location</a>
+					</div>
+
+					<div>
+						<h4>Feedback</h4>
+						<p>We value your feedback to improve our AI system.</p>
+						<a href="#">Give Feedback</a>
+					</div>
+				</li>
+
+			</ul>
+		</div>
+	</div>
+
+	<div class="footer">
+		<div>
+			<p>&#169; AI Complaint Prioritizer</p>
+			<ul>
+				<li><a href="#">Privacy Policy</a></li>
+				<li><a href="#">Terms And Conditions</a></li>
+			</ul>
+			<div class="connect">
+				<a href="#" id="twitter">Twitter</a>
+				<a href="#" id="facebook">Facebook</a>
+				<a href="#" id="googleplus">Google+</a>
+			</div>
+		</div>
+	</div>
+</body>
+</html>

@@ -1,0 +1,111 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Categories - AI Complaint Prioritizer</title>
+	<link rel="stylesheet" href="{% static 'css/style.css' %}" type="text/css">
+</head>
+<body>
+	<div class="header">
+		<div>
+			<a href="{% url 'index' %}" id="logo"><img src="{% static 'images/logo1.png' %}" alt="images/logo1.png"></a>
+			<ul>
+				<li>
+					<a href="{% url 'index' %}">Home</a>
+				</li>
+				<li>
+					<a href="{% url 'about' %}">About System</a>
+				</li>
+				<li class="selected">
+					<a href="{% url 'collections' %}">Categories</a>
+					<ul>
+						<li>
+							<a href="{% url 'collections' %}">Public Issues</a>
+						</li>
+						<li>
+							<a href="{% url 'collections' %}">Service Complaints</a>
+						</li>
+					</ul>
+				</li>
+				<li>
+					<a href="{% url 'blog' %}">Complaint History</a>
+				</li>
+				<li>
+					<a href="{% url 'locator' %}">Contact</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+
+	<div class="body">
+		<div class="collections">
+			<div class="navigation">
+				<ul>
+					<li class="selected"><a href="#">Public Issues</a></li>
+					<li><a href="#">Electricity</a></li>
+					<li><a href="#">Water Supply</a></li>
+					<li><a href="#">Road & Transport</a></li>
+					<li><a href="#">Sanitation</a></li>
+					<li><a href="#">Public Safety</a></li>
+				</ul>
+			</div>
+
+			<div>
+				<h2>Complaint Categories</h2>
+
+				<ul>
+					<li>
+						<a href="{% url 'index' %}?type=electricity">
+							<img src="{% static 'images/figure11.jpg' %}" alt="">
+						</a>
+					</li>
+					<li>
+						<a href="{% url 'index' %}?type=water">
+							<img src="{% static 'images/figure12.jpg' %}" alt="">
+						</a>
+					</li>
+					<li>
+						<a href="{% url 'index' %}?type=road">
+							<img src="{% static 'images/figure13.jpg' %}" alt="">
+						</a>
+					</li>
+				</ul>
+
+				<ul>
+					<li>
+						<a href="{% url 'index' %}?type=sanitation">
+							<img src="{% static 'images/figure14.jpg' %}" alt="">
+						</a>
+					</li>
+					<li>
+						<a href="{% url 'index' %}?type=safety">
+							<img src="{% static 'images/figure15.jpg' %}" alt="">
+						</a>
+					</li>
+					<li>
+						<a href="{% url 'index' %}?type=general">
+							<img src="{% static 'images/figure16.jpg' %}" alt="">
+						</a>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+
+	<div class="footer">
+		<div>
+			<p>&#169; AI Complaint Prioritizer</p>
+			<ul>
+				<li><a href="#">Privacy Policy</a></li>
+				<li><a href="#">Terms And Conditions</a></li>
+			</ul>
+			<div class="connect">
+				<a href="#" id="twitter">Twitter</a>
+				<a href="#" id="facebook">Facebook</a>
+				<a href="#" id="googleplus">Google+</a>
+			</div>
+		</div>
+	</div>
+</body>
+</html>

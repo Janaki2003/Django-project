@@ -1,0 +1,121 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>AI Complaint Prioritizer</title>
+	<link rel="stylesheet" href="{% static 'css/style.css' %}" type="text/css">
+</head>
+<body>
+	<div class="header">
+		<div>
+			<a href="{% url 'index' %}" id="logo">
+				<img src="{% static 'images/logo1.png' %}" alt="images/logo1.png">
+			</a>
+			<ul>
+				<li class="selected">
+					<a href="{% url 'index' %}">Home</a>
+				</li>
+				<li>
+					<a href="{% url 'about' %}">About System</a>
+				</li>
+				<li>
+					<a href="{% url 'collections' %}">Categories</a>
+					<ul>
+						<li><a href="{% url 'collections' %}">Public Issues</a></li>
+						<li><a href="{% url 'collections' %}">Service Complaints</a></li>
+					</ul>
+				</li>
+				<li>
+					<a href="{% url 'blog' %}">Complaint History</a>
+				</li>
+				<li>
+					<a href="{% url 'locator' %}">Contact</a>
+				</li>
+			</ul>
+		</div>
+
+		<div class="featured">
+			
+			<div>
+				<h3>Smart... <br> Fast... Reliable...</h3>
+				<a href="#complaint">Submit Complaint</a>
+			</div>
+		</div>
+	</div>
+
+	<div class="body">
+		<div>
+			<h2>AI-Based Smart Complaint Prioritization System</h2>
+			<p>
+				This system helps users submit complaints and automatically prioritizes them using Artificial Intelligence. 
+				Critical issues are identified and resolved faster, improving efficiency and public service response.
+			</p>
+
+			<!-- Complaint Form -->
+			<div id="complaint">
+				<h3>Submit Your Complaint</h3>
+				<form method="POST">
+					{% csrf_token %}
+					
+					<label>Enter Complaint</label><br>
+					<textarea name="complaint" rows="4" cols="50"></textarea><br><br>
+
+					<label>Select Category</label><br>
+					<select name="category">
+						<option>Electricity</option>
+						<option>Water Supply</option>
+						<option>Road Issues</option>
+						<option>Sanitation</option>
+						<option>Public Safety</option>
+					</select><br><br>
+
+					<input type="submit" value="Submit Complaint">
+				</form>
+			</div>
+
+			<ul>
+				<li>
+					<a href="{% url 'collections' %}">
+						<img src="{% static 'images/review.jpeg' %}" alt="">
+					</a>
+					<a href="{% url 'collections' %}">View Categories</a>
+				</li>
+				<li>
+					<a href="{% url 'blog' %}">
+						<img src="{% static 'images/review.jpeg' %}" alt="">
+					</a>
+					<a href="{% url 'blog' %}">Complaint History</a>
+				</li>
+				<li>
+					<a href="{% url 'about' %}">
+						<img src="{% static 'images/review.jpeg' %}" alt="">
+					</a>
+					<a href="{% url 'about' %}">About System</a>
+				</li>
+				<li>
+					<a href="{% url 'locator' %}">
+						<img src="{% static 'images/review.jpeg' %}" alt="">
+					</a>
+					<a href="{% url 'locator' %}">Contact</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+
+	<div class="footer">
+		<div>
+			<p>&#169; AI Complaint Prioritizer</p>
+			<ul>
+				<li><a href="#">Privacy Policy</a></li>
+				<li><a href="#">Terms And Conditions</a></li>
+			</ul>
+			<div class="connect">
+				<a href="#" id="twitter">Twitter</a>
+				<a href="#" id="facebook">Facebook</a>
+				<a href="#" id="googleplus">Google+</a>
+			</div>
+		</div>
+	</div>
+</body>
+</html>

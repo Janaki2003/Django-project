@@ -1,0 +1,150 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Complaint History - AI Complaint Prioritizer</title>
+	<link rel="stylesheet" href="{% static 'css/style.css' %}" type="text/css">
+</head>
+<body>
+	<div class="header">
+		<div>
+			<a href="{% url 'index' %}" id="logo"><img src="{% static 'images/logo1.png' %}" alt="images/logo1.png"></a>
+			<ul>
+				<li>
+					<a href="{% url 'index' %}">Home</a>
+				</li>
+				<li>
+					<a href="{% url 'about' %}">About System</a>
+				</li>
+				<li>
+					<a href="{% url 'collections' %}">Categories</a>
+					<ul>
+						<li><a href="{% url 'collections' %}">Public Issues</a></li>
+						<li><a href="{% url 'collections' %}">Service Complaints</a></li>
+					</ul>
+				</li>
+				<li class="selected">
+					<a href="{% url 'blog' %}">Complaint History</a>
+				</li>
+				<li>
+					<a href="{% url 'locator' %}">Contact</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+
+	<div class="body">
+		<div class="blog">
+			<div>
+
+				<!-- Complaint 1 -->
+				<div>
+					<div>
+						<span>April 3, 2026</span>
+						<h3><a href="#">Water Leakage Issue</a></h3>
+						<a href="#">Priority: HIGH 🔴</a>
+						<span>Category: Water Supply</span>
+					</div>
+					<div>
+						<img src="{% static 'images/mainbg.jpg' %}" alt="">
+						<p>
+							There is a major water leakage in the main pipeline causing flooding in the area. Immediate action is required.
+						</p>
+					</div>
+				</div>
+
+				<!-- Complaint 2 -->
+				<div>
+					<div>
+						<span>April 2, 2026</span>
+						<h3><a href="#">Street Light Not Working</a></h3>
+						<a href="#">Priority: MEDIUM 🟡</a>
+						<span>Category: Electricity</span>
+					</div>
+					<div>
+						<img src="{% static 'images/roadsaftey.jpg' %}" alt="">
+						<p>
+							Street lights in our area are not functioning properly, causing inconvenience during night time.
+						</p>
+					</div>
+				</div>
+
+				<!-- Complaint 3 -->
+				<div>
+					<div>
+						<span>April 1, 2026</span>
+						<h3><a href="#">Garbage Collection Delay</a></h3>
+						<a href="#">Priority: LOW 🟢</a>
+						<span>Category: Sanitation</span>
+					</div>
+					<div>
+						<img src="{% static 'images/waterleak.jpg' %}" alt="">
+						<p>
+							Garbage has not been collected for the past few days. Kindly arrange regular collection.
+						</p>
+					</div>
+				</div>
+
+			</div>
+
+			<!-- Sidebar -->
+			<div>
+
+				<div>
+					<h3>Recent Complaints</h3>
+					<ul>
+						<li><a href="#">Water Leakage Issue</a></li>
+						<li><a href="#">Street Light Problem</a></li>
+						<li><a href="#">Garbage Delay</a></li>
+					</ul>
+				</div>
+
+				<div>
+					<h3>High Priority</h3>
+					<ul>
+						<li><a href="#">Water Leakage</a></li>
+						<li><a href="#">Fire Emergency</a></li>
+					</ul>
+				</div>
+
+				<div>
+					<h3>Categories</h3>
+					<ul>
+						<li><a href="#">Water Supply</a></li>
+						<li><a href="#">Electricity</a></li>
+						<li><a href="#">Road Issues</a></li>
+						<li><a href="#">Sanitation</a></li>
+						<li><a href="#">Public Safety</a></li>
+					</ul>
+				</div>
+
+				<div>
+					<h3>Archive</h3>
+					<ul>
+						<li><a href="#">April 2026</a></li>
+						<li><a href="#">March 2026</a></li>
+						<li><a href="#">February 2026</a></li>
+					</ul>
+				</div>
+
+			</div>
+		</div>
+	</div>
+
+	<div class="footer">
+		<div>
+			<p>&#169; AI Complaint Prioritizer</p>
+			<ul>
+				<li><a href="#">Privacy Policy</a></li>
+				<li><a href="#">Terms And Conditions</a></li>
+			</ul>
+			<div class="connect">
+				<a href="#" id="twitter">Twitter</a>
+				<a href="#" id="facebook">Facebook</a>
+				<a href="#" id="googleplus">Google+</a>
+			</div>
+		</div>
+	</div>
+</body>
+</html>
